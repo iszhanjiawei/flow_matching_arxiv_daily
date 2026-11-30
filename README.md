@@ -1,4 +1,4 @@
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,22 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation**|Ji Pei et.al.|[2611.37173](http://arxiv.org/abs/2611.37173)|null|
+|**2026-11-27**|**GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization**|Hui Liu et.al.|[2611.36926](http://arxiv.org/abs/2611.36926)|null|
+|**2026-11-27**|**ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching**|Ruoyu Wang et.al.|[2611.36810](http://arxiv.org/abs/2611.36810)|null|
+|**2026-11-26**|**How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models**|Pedro Moreira et.al.|[2611.36676](http://arxiv.org/abs/2611.36676)|null|
+|**2026-11-26**|**KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment**|Ivan Kirillov et.al.|[2611.36545](http://arxiv.org/abs/2611.36545)|null|
+|**2026-11-26**|**Groups Shape Futures, Futures Define Groups: Hypothesis-Conditioned Hypergraph Flow Matching for Collective Motion Forecasting**|Rui Gan et.al.|[2611.36455](http://arxiv.org/abs/2611.36455)|null|
+|**2026-11-26**|**ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure**|Jim Yun-Jin Li et.al.|[2611.36394](http://arxiv.org/abs/2611.36394)|null|
+|**2026-11-26**|**Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?**|Xuanrui Huang et.al.|[2611.36326](http://arxiv.org/abs/2611.36326)|null|
+|**2026-11-26**|**Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models**|Po-Heng Chen et.al.|[2611.36153](http://arxiv.org/abs/2611.36153)|null|
+|**2026-11-26**|**From Story to Staging: 3D Figures, Camera, and Light References Learned from Film**|Yunge Wen et.al.|[2611.36037](http://arxiv.org/abs/2611.36037)|null|
+|**2026-11-26**|**Do Feature Attributions Need Generative Flows? A Theoretical and Empirical Reality Check**|Emre Kavak et.al.|[2611.36030](http://arxiv.org/abs/2611.36030)|null|
+|**2026-11-26**|**AngularFM: Flow Matching on Joint Circles for Robot Manipulation**|Jiahang Tu et.al.|[2611.35721](http://arxiv.org/abs/2611.35721)|null|
+|**2026-11-26**|**Boundary Fragility in Chunked Robot Manipulation and Post-Training**|Qiancheng Zhou et.al.|[2611.35684](http://arxiv.org/abs/2611.35684)|null|
+|**2026-11-26**|**Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal Vocalizations**|Guoqiang Hu et.al.|[2611.35660](http://arxiv.org/abs/2611.35660)|null|
+|**2026-11-26**|**GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learning**|Shauryaraj Jilkar et.al.|[2611.35567](http://arxiv.org/abs/2611.35567)|null|
+|**2026-11-26**|**Learning Where to Start: Flow-Matching for Graph Layout Crossing Minimization**|Yifan Hu et.al.|[2611.35511](http://arxiv.org/abs/2611.35511)|null|
 |**2026-11-25**|**OmniAct: One Policy, One Million Embodiments**|Xiang Fan et.al.|[2611.33158](http://arxiv.org/abs/2611.33158)|null|
 |**2026-11-25**|**DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models**|Sichen Wu et.al.|[2611.32665](http://arxiv.org/abs/2611.32665)|null|
 |**2026-11-25**|**EffectWAM: Learning Action-Grounded Effects for Robot Manipulation**|Yuan Zhang et.al.|[2611.32053](http://arxiv.org/abs/2611.32053)|null|
@@ -24,6 +40,8 @@
 |**2026-11-25**|**X-Matte: VAE-Free Pixel-Space Flow Matching for Single-Step Image Matting**|Zanyi Wang et.al.|[2611.33874](http://arxiv.org/abs/2611.33874)|null|
 |**2026-11-25**|**Probabilistic Monocular Biomechanical Reconstruction via Guided Flow Matching**|R. James Cotton et.al.|[2611.33809](http://arxiv.org/abs/2611.33809)|null|
 |**2026-11-25**|**FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models**|Jiaming Liang et.al.|[2611.33635](http://arxiv.org/abs/2611.33635)|null|
+|**2026-11-25**|**Testing Homogeneity of Conditional Distributions: A $U$ -Statistic Based on Flow Matching**|Changbo Zhu et.al.|[2611.35320](http://arxiv.org/abs/2611.35320)|null|
+|**2026-11-25**|**Hybrid Neural Network Training with Two-Dimensional Model-Based Subspace Search**|Churui Wang et.al.|[2611.35060](http://arxiv.org/abs/2611.35060)|null|
 |**2026-11-24**|**iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction**|Vansh Kapoor et.al.|[2611.33141](http://arxiv.org/abs/2611.33141)|null|
 |**2026-11-24**|**HazeFlux: Few-Step Generative Priors for Real-World Image Dehazing**|Yunong Liu et.al.|[2611.32632](http://arxiv.org/abs/2611.32632)|null|
 |**2026-11-24**|**Every Edit Its Own Budget: Per-Instruction Token Freezing for Training-Free Acceleration of Multi-Edit Image Editing**|Jyotirmoy Nath et.al.|[2611.32407](http://arxiv.org/abs/2611.32407)|null|
@@ -3164,5 +3182,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
