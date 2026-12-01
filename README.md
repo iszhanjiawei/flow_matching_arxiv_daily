@@ -1,4 +1,4 @@
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -17,6 +17,11 @@
 |**2026-11-27**|**Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation**|Ji Pei et.al.|[2611.37173](http://arxiv.org/abs/2611.37173)|null|
 |**2026-11-27**|**GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization**|Hui Liu et.al.|[2611.36926](http://arxiv.org/abs/2611.36926)|null|
 |**2026-11-27**|**ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching**|Ruoyu Wang et.al.|[2611.36810](http://arxiv.org/abs/2611.36810)|null|
+|**2026-11-27**|**TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks**|Jacob Lin et.al.|[2611.37954](http://arxiv.org/abs/2611.37954)|null|
+|**2026-11-27**|**Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations**|Leena Iwamoto et.al.|[2611.37940](http://arxiv.org/abs/2611.37940)|null|
+|**2026-11-27**|**Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching**|Jonas Teufel et.al.|[2611.37801](http://arxiv.org/abs/2611.37801)|null|
+|**2026-11-27**|**Quantum measure transport for universal sampling and generative artificial intelligence**|Benjamin Savinson et.al.|[2611.37522](http://arxiv.org/abs/2611.37522)|null|
+|**2026-11-27**|**Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement**|Kaichun Qiao et.al.|[2611.37349](http://arxiv.org/abs/2611.37349)|null|
 |**2026-11-26**|**How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models**|Pedro Moreira et.al.|[2611.36676](http://arxiv.org/abs/2611.36676)|null|
 |**2026-11-26**|**KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment**|Ivan Kirillov et.al.|[2611.36545](http://arxiv.org/abs/2611.36545)|null|
 |**2026-11-26**|**Groups Shape Futures, Futures Define Groups: Hypothesis-Conditioned Hypergraph Flow Matching for Collective Motion Forecasting**|Rui Gan et.al.|[2611.36455](http://arxiv.org/abs/2611.36455)|null|
@@ -3182,5 +3187,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
