@@ -1,4 +1,4 @@
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback**|Qingchen Xie et.al.|[2612.04116](http://arxiv.org/abs/2612.04116)|null|
+|**2026-12-02**|**CCPL: Continuous Causal Predictive Learning for Spatially Queryable Visual Representations**|Changho Choi et.al.|[2612.03985](http://arxiv.org/abs/2612.03985)|null|
+|**2026-12-02**|**DefO-Flow: Monocular 4D Garment Reconstruction with Shape and Deformation Flows**|Yingxuan You et.al.|[2612.03960](http://arxiv.org/abs/2612.03960)|null|
+|**2026-12-02**|**Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry**|Yoann Boget et.al.|[2612.03943](http://arxiv.org/abs/2612.03943)|null|
+|**2026-12-02**|**Eq-WaLa: Equivariant Augmentation and Regularization for Wavelet Latent Flow Matching**|Ka-Hei Hui et.al.|[2612.03882](http://arxiv.org/abs/2612.03882)|null|
+|**2026-12-02**|**DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies**|Kwanjoon Park et.al.|[2612.03855](http://arxiv.org/abs/2612.03855)|null|
+|**2026-12-02**|**Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours**|Hirotaka Okada et.al.|[2612.03631](http://arxiv.org/abs/2612.03631)|null|
+|**2026-12-02**|**NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio**|Zining Liang et.al.|[2612.03408](http://arxiv.org/abs/2612.03408)|null|
+|**2026-12-02**|**Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models**|Xiwen Chen et.al.|[2612.03325](http://arxiv.org/abs/2612.03325)|null|
+|**2026-12-02**|**DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing**|Jinming Zhang et.al.|[2612.01480](http://arxiv.org/abs/2612.01480)|null|
+|**2026-12-01**|**A Physics-Grounded World Model of Brain Tissue: Rendering, Inverting and Intervening on Microstructure in MRI**|Mert Sisman et.al.|[2612.02861](http://arxiv.org/abs/2612.02861)|null|
+|**2026-12-01**|**HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas**|Anirban Samaddar et.al.|[2612.02743](http://arxiv.org/abs/2612.02743)|null|
+|**2026-12-01**|**Enabling Denoising Score Matching Type Training for Manifold Diffusion Model via Momentum and Splitting**|Lingkai Kong et.al.|[2612.02640](http://arxiv.org/abs/2612.02640)|null|
+|**2026-12-01**|**Generative emulation of past and near-future climate variability**|Violette Launeau et.al.|[2612.02227](http://arxiv.org/abs/2612.02227)|null|
+|**2026-12-01**|**CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References**|Junming Chen et.al.|[2612.02117](http://arxiv.org/abs/2612.02117)|null|
+|**2026-12-01**|**SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing**|Guoqiang Yang et.al.|[2612.02106](http://arxiv.org/abs/2612.02106)|null|
+|**2026-12-01**|**Flow matching-based segmentation of non-Gaussian time series**|Yuting Liang et.al.|[2612.01927](http://arxiv.org/abs/2612.01927)|null|
+|**2026-12-01**|**MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement**|Zongcai Du et.al.|[2612.01638](http://arxiv.org/abs/2612.01638)|null|
+|**2026-12-01**|**Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments**|Yijin Xing et.al.|[2612.01613](http://arxiv.org/abs/2612.01613)|null|
+|**2026-12-01**|**Antithetic Flow-Matching Residuals for Multi-Class Anomaly Detection**|Shayan Shashaani et.al.|[2612.01546](http://arxiv.org/abs/2612.01546)|null|
 |**2026-11-27**|**Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation**|Ji Pei et.al.|[2611.37173](http://arxiv.org/abs/2611.37173)|null|
 |**2026-11-27**|**GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization**|Hui Liu et.al.|[2611.36926](http://arxiv.org/abs/2611.36926)|null|
 |**2026-11-27**|**ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching**|Ruoyu Wang et.al.|[2611.36810](http://arxiv.org/abs/2611.36810)|null|
@@ -3187,5 +3207,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
