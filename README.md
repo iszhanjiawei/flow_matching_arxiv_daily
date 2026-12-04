@@ -1,4 +1,4 @@
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,24 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Ziqi Ye et.al.|[2612.06315](http://arxiv.org/abs/2612.06315)|null|
+|**2026-12-03**|**Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models**|Bofang Jia et.al.|[2612.06153](http://arxiv.org/abs/2612.06153)|null|
+|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090](http://arxiv.org/abs/2612.06090)|null|
+|**2026-12-03**|**Flow-based Slice Sampling**|Anne Gierich et.al.|[2612.06030](http://arxiv.org/abs/2612.06030)|null|
+|**2026-12-03**|**Towards Training Your Language Flow Model from Scratch**|Adnen Abdessaied et.al.|[2612.06003](http://arxiv.org/abs/2612.06003)|null|
+|**2026-12-03**|**HyFi-Flow: Dependency-Preserving Latent Generation for Hybrid Financial Data Synthesis**|Yayun Xu et.al.|[2612.05829](http://arxiv.org/abs/2612.05829)|null|
+|**2026-12-03**|**Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows**|Azmi Haider et.al.|[2612.05828](http://arxiv.org/abs/2612.05828)|null|
+|**2026-12-03**|**Flow-Matching-Based Wireless Video Transmission With Late-Information Integration**|Jingwen Fu et.al.|[2612.05718](http://arxiv.org/abs/2612.05718)|null|
+|**2026-12-03**|**Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing**|Sen Yan et.al.|[2612.05689](http://arxiv.org/abs/2612.05689)|null|
+|**2026-12-03**|**FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching**|Han Xu et.al.|[2612.05279](http://arxiv.org/abs/2612.05279)|null|
+|**2026-12-03**|**Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching**|Haoze Chang et.al.|[2612.05240](http://arxiv.org/abs/2612.05240)|null|
+|**2026-12-03**|**SARe++: Appearance-Aware 3D Fragment Reassembly with Online Diffusion Reinforcement**|Hanze Jia et.al.|[2612.05199](http://arxiv.org/abs/2612.05199)|null|
+|**2026-12-03**|**Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching**|Jianxun Cui et.al.|[2612.05187](http://arxiv.org/abs/2612.05187)|null|
+|**2026-12-03**|**A Geometric Analysis of Density and Amplitude Coupling in Classifier-Free Guidance**|Nicolas Zilberstetin et.al.|[2612.05170](http://arxiv.org/abs/2612.05170)|null|
+|**2026-12-03**|**Forecasting Seismic Wavefields with Latent Flow Matching for Earthquake Early Warning**|Yang Wang et.al.|[2612.05146](http://arxiv.org/abs/2612.05146)|null|
+|**2026-12-03**|**Rethinking the Final Update: Recovering Quality in Few-Step Diffusion with Distilled Students**|Jing Wang et.al.|[2612.05142](http://arxiv.org/abs/2612.05142)|null|
+|**2026-12-03**|**PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision**|Taiga Ohbe et.al.|[2612.05027](http://arxiv.org/abs/2612.05027)|null|
+|**2026-12-03**|**HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space**|Mirlan Karimov et.al.|[2612.04834](http://arxiv.org/abs/2612.04834)|null|
 |**2026-12-02**|**JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback**|Qingchen Xie et.al.|[2612.04116](http://arxiv.org/abs/2612.04116)|null|
 |**2026-12-02**|**CCPL: Continuous Causal Predictive Learning for Spatially Queryable Visual Representations**|Changho Choi et.al.|[2612.03985](http://arxiv.org/abs/2612.03985)|null|
 |**2026-12-02**|**DefO-Flow: Monocular 4D Garment Reconstruction with Shape and Deformation Flows**|Yingxuan You et.al.|[2612.03960](http://arxiv.org/abs/2612.03960)|null|
@@ -3207,5 +3225,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
