@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation**|Bo Zhan et.al.|[2612.07734](http://arxiv.org/abs/2612.07734)|null|
+|**2026-12-04**|**EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding**|Lin Che et.al.|[2612.07645](http://arxiv.org/abs/2612.07645)|null|
+|**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Ilyos Khujayarov et.al.|[2612.07608](http://arxiv.org/abs/2612.07608)|null|
+|**2026-12-04**|**SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction**|Zheng Fang et.al.|[2612.07278](http://arxiv.org/abs/2612.07278)|null|
+|**2026-12-04**|**EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model**|Yitong Li et.al.|[2612.07016](http://arxiv.org/abs/2612.07016)|null|
+|**2026-12-04**|**Physics-Aware Generative Trajectory Planning at the Limits of Vehicle Handling**|Seokjun Lee et.al.|[2612.06910](http://arxiv.org/abs/2612.06910)|null|
+|**2026-12-04**|**Timeline as Interface: Unified Text--Motion Generation and Understanding with Temporal Precision**|Rong Ou et.al.|[2612.06805](http://arxiv.org/abs/2612.06805)|null|
+|**2026-12-04**|**GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models**|Zhuolun Zhong et.al.|[2612.06802](http://arxiv.org/abs/2612.06802)|null|
+|**2026-12-04**|**Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States**|Mohammad G. Torghabeh et.al.|[2612.06736](http://arxiv.org/abs/2612.06736)|null|
 |**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Ziqi Ye et.al.|[2612.06315](http://arxiv.org/abs/2612.06315)|null|
 |**2026-12-03**|**Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models**|Bofang Jia et.al.|[2612.06153](http://arxiv.org/abs/2612.06153)|null|
 |**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090](http://arxiv.org/abs/2612.06090)|null|
@@ -32,6 +41,7 @@
 |**2026-12-03**|**Rethinking the Final Update: Recovering Quality in Few-Step Diffusion with Distilled Students**|Jing Wang et.al.|[2612.05142](http://arxiv.org/abs/2612.05142)|null|
 |**2026-12-03**|**PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision**|Taiga Ohbe et.al.|[2612.05027](http://arxiv.org/abs/2612.05027)|null|
 |**2026-12-03**|**HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space**|Mirlan Karimov et.al.|[2612.04834](http://arxiv.org/abs/2612.04834)|null|
+|**2026-12-03**|**Flux Learns to Write**|Onkar Susladkar et.al.|[2612.06439](http://arxiv.org/abs/2612.06439)|null|
 |**2026-12-02**|**JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback**|Qingchen Xie et.al.|[2612.04116](http://arxiv.org/abs/2612.04116)|null|
 |**2026-12-02**|**CCPL: Continuous Causal Predictive Learning for Spatially Queryable Visual Representations**|Changho Choi et.al.|[2612.03985](http://arxiv.org/abs/2612.03985)|null|
 |**2026-12-02**|**DefO-Flow: Monocular 4D Garment Reconstruction with Shape and Deformation Flows**|Yingxuan You et.al.|[2612.03960](http://arxiv.org/abs/2612.03960)|null|
@@ -3225,5 +3235,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
