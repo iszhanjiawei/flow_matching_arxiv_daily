@@ -14,6 +14,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**Inference-Time Self-Aligned Drift for Few-Step Flow Matching**|Shigui Li et.al.|[2612.11580](http://arxiv.org/abs/2612.11580)|null|
+|**2026-12-07**|**Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models**|Aryan Das et.al.|[2612.11542](http://arxiv.org/abs/2612.11542)|null|
+|**2026-12-07**|**ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction**|Yanping Wu et.al.|[2612.11458](http://arxiv.org/abs/2612.11458)|null|
+|**2026-12-07**|**SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching**|Kieu T. T. Vo et.al.|[2612.11238](http://arxiv.org/abs/2612.11238)|null|
+|**2026-12-07**|**Sheaf-Based Geometric Transport for Structure-Based Drug Design**|Alessio Borgi et.al.|[2612.11198](http://arxiv.org/abs/2612.11198)|null|
+|**2026-12-07**|**Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework**|Wendi Cai et.al.|[2612.11138](http://arxiv.org/abs/2612.11138)|null|
+|**2026-12-07**|**Spectral Flow Matching: Stabilizing Stochastic GFlowNets via Frequency-Domain Regularization**|Nadhir Hassen et.al.|[2612.11033](http://arxiv.org/abs/2612.11033)|null|
+|**2026-12-07**|**DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation**|Chanyoung Park et.al.|[2612.10500](http://arxiv.org/abs/2612.10500)|null|
+|**2026-12-07**|**MXI-PhysICL: Adapting Robotic Manipulation to Unseen Physics from Routine Interactions**|Shihao Zhou et.al.|[2612.10457](http://arxiv.org/abs/2612.10457)|null|
+|**2026-12-07**|**Stimulus-conditioned Flow Matching Captures Shared Variability in Population Spike Trains**|Federico D'Agostino et.al.|[2612.10418](http://arxiv.org/abs/2612.10418)|null|
+|**2026-12-07**|**Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images**|Yuhang Zhang et.al.|[2612.10350](http://arxiv.org/abs/2612.10350)|null|
+|**2026-12-07**|**Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control**|Yan Zhang et.al.|[2612.10340](http://arxiv.org/abs/2612.10340)|null|
+|**2026-12-07**|**Source Motion Forcing for Trajectory-Consistent Causal Video Generation**|Kai Wu et.al.|[2612.10325](http://arxiv.org/abs/2612.10325)|null|
+|**2026-12-07**|**Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching**|Wenjie Cai et.al.|[2612.10304](http://arxiv.org/abs/2612.10304)|null|
+|**2026-12-07**|**DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies**|Changchuan Yang et.al.|[2612.10186](http://arxiv.org/abs/2612.10186)|null|
+|**2026-12-06**|**Generative Couplings via Majorization-Minimization**|Mathieu Chalvidal et.al.|[2612.10032](http://arxiv.org/abs/2612.10032)|null|
+|**2026-12-06**|**Learning Feedforward Actions with Flow Matching for Remote Magnetic Levitation**|Cristiano Sartini et.al.|[2612.09942](http://arxiv.org/abs/2612.09942)|null|
+|**2026-12-06**|**Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation**|Juyi Sheng et.al.|[2612.09895](http://arxiv.org/abs/2612.09895)|null|
+|**2026-12-06**|**PLASMAFLOW: Data-driven simulation of tokamak plasma diagnostics**|Milan Tresoor et.al.|[2612.09728](http://arxiv.org/abs/2612.09728)|null|
+|**2026-12-06**|**EXPO2: Performant Expressive Policy RL That Works Out of the Box**|Perry Dong et.al.|[2612.09497](http://arxiv.org/abs/2612.09497)|null|
 |**2026-12-04**|**LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation**|Bo Zhan et.al.|[2612.07734](http://arxiv.org/abs/2612.07734)|null|
 |**2026-12-04**|**EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding**|Lin Che et.al.|[2612.07645](http://arxiv.org/abs/2612.07645)|null|
 |**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Ilyos Khujayarov et.al.|[2612.07608](http://arxiv.org/abs/2612.07608)|null|
