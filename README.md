@@ -1,4 +1,4 @@
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,12 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**Noise Schedule Tuning for Flow Matching**|Maria-Florina Balcan et.al.|[2612.13634](http://arxiv.org/abs/2612.13634)|null|
+|**2026-12-08**|**MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation**|Ruizhang Xu et.al.|[2612.13372](http://arxiv.org/abs/2612.13372)|null|
+|**2026-12-08**|**PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience**|Shenghan Lin et.al.|[2612.13002](http://arxiv.org/abs/2612.13002)|null|
+|**2026-12-08**|**Advances in Neural Optimal Transport**|Théo Uscidda et.al.|[2612.12713](http://arxiv.org/abs/2612.12713)|null|
+|**2026-12-08**|**Route Choice as Generative Modeling: On the Equivalence and Generalization of Logit Route Choice via Generative Flow Networks**|Seongjin Choi et.al.|[2612.12346](http://arxiv.org/abs/2612.12346)|null|
+|**2026-12-08**|**SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions**|Youchao Zhang et.al.|[2612.12251](http://arxiv.org/abs/2612.12251)|null|
 |**2026-12-07**|**Inference-Time Self-Aligned Drift for Few-Step Flow Matching**|Shigui Li et.al.|[2612.11580](http://arxiv.org/abs/2612.11580)|null|
 |**2026-12-07**|**Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models**|Aryan Das et.al.|[2612.11542](http://arxiv.org/abs/2612.11542)|null|
 |**2026-12-07**|**ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction**|Yanping Wu et.al.|[2612.11458](http://arxiv.org/abs/2612.11458)|null|
@@ -29,6 +35,10 @@
 |**2026-12-07**|**Source Motion Forcing for Trajectory-Consistent Causal Video Generation**|Kai Wu et.al.|[2612.10325](http://arxiv.org/abs/2612.10325)|null|
 |**2026-12-07**|**Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching**|Wenjie Cai et.al.|[2612.10304](http://arxiv.org/abs/2612.10304)|null|
 |**2026-12-07**|**DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies**|Changchuan Yang et.al.|[2612.10186](http://arxiv.org/abs/2612.10186)|null|
+|**2026-12-07**|**AnchorFlowNet: Extreme Point Cloud Upsampling via Point-Anchored Completion and Distribution-Aware Flow Matching**|Guowei Fu et.al.|[2612.12213](http://arxiv.org/abs/2612.12213)|null|
+|**2026-12-07**|**BasisFlow: Accelerating Flow Matching Model via Global Temporal-Basis Distillation**|Yunxiang Liu et.al.|[2612.12152](http://arxiv.org/abs/2612.12152)|null|
+|**2026-12-07**|**Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS**|Gauri Tripathi et.al.|[2612.12071](http://arxiv.org/abs/2612.12071)|null|
+|**2026-12-07**|**A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning**|Adrian Mircea Nenu et.al.|[2612.11873](http://arxiv.org/abs/2612.11873)|null|
 |**2026-12-06**|**Generative Couplings via Majorization-Minimization**|Mathieu Chalvidal et.al.|[2612.10032](http://arxiv.org/abs/2612.10032)|null|
 |**2026-12-06**|**Learning Feedforward Actions with Flow Matching for Remote Magnetic Levitation**|Cristiano Sartini et.al.|[2612.09942](http://arxiv.org/abs/2612.09942)|null|
 |**2026-12-06**|**Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation**|Juyi Sheng et.al.|[2612.09895](http://arxiv.org/abs/2612.09895)|null|
@@ -3255,5 +3265,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
