@@ -1,4 +1,4 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Learning Acoustic Scene Decomposition**|Yiduo Hao et.al.|[2612.17263](http://arxiv.org/abs/2612.17263)|null|
+|**2026-12-10**|**Which SDE Does Bridge Matching Learn from Time Series?**|Onno Pfohl et.al.|[2612.17252](http://arxiv.org/abs/2612.17252)|null|
+|**2026-12-10**|**Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching**|Adhiraj Banerjee et.al.|[2612.17207](http://arxiv.org/abs/2612.17207)|null|
+|**2026-12-10**|**Energy-Guided Functional Flow Matching for Soliton Generation**|Alfredo Padilla-Loyola et.al.|[2612.17043](http://arxiv.org/abs/2612.17043)|null|
+|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Diyuan Hou et.al.|[2612.17024](http://arxiv.org/abs/2612.17024)|null|
+|**2026-12-10**|**CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models**|Tiankuo Hou et.al.|[2612.16783](http://arxiv.org/abs/2612.16783)|null|
+|**2026-12-10**|**SeisFlow: A Reusable Generative-Prior Framework for Unified Seismic Processing**|Hao Zhang et.al.|[2612.16654](http://arxiv.org/abs/2612.16654)|null|
+|**2026-12-10**|**OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport**|Qichao Wang et.al.|[2612.16641](http://arxiv.org/abs/2612.16641)|null|
+|**2026-12-10**|**SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching**|Yuxuan Li et.al.|[2612.16613](http://arxiv.org/abs/2612.16613)|null|
+|**2026-12-10**|**TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video**|Xiangyu Sai et.al.|[2612.16588](http://arxiv.org/abs/2612.16588)|null|
+|**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee et.al.|[2612.16461](http://arxiv.org/abs/2612.16461)|null|
+|**2026-12-10**|**Generative Search Steps for Black-Box Optimization**|Jin-Mao Jia et.al.|[2612.16449](http://arxiv.org/abs/2612.16449)|null|
+|**2026-12-10**|**Perturbing the Path: Hard-Clock Flow Matching as a Limited-Data Regularizer**|Hyun-Tae Choi et.al.|[2612.16330](http://arxiv.org/abs/2612.16330)|null|
+|**2026-12-10**|**Sampling correlated nucleons in $^{16}$ O with flow matching generative model**|Jia-Nan Lu et.al.|[2612.16201](http://arxiv.org/abs/2612.16201)|null|
+|**2026-12-10**|**ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models**|Jiaxiang Zhou et.al.|[2612.16079](http://arxiv.org/abs/2612.16079)|null|
+|**2026-12-10**|**LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS**|Detai Xin et.al.|[2612.16022](http://arxiv.org/abs/2612.16022)|null|
+|**2026-12-10**|**Optimal Crystal Flow for Fast and Reliable Crystal Generation**|Seunghoon Yi et.al.|[2612.15987](http://arxiv.org/abs/2612.15987)|null|
+|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Yeji Choi et.al.|[2612.15485](http://arxiv.org/abs/2612.15485)|null|
+|**2026-12-09**|**Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast**|Luchao Qi et.al.|[2612.15464](http://arxiv.org/abs/2612.15464)|null|
+|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Fan Yang et.al.|[2612.15351](http://arxiv.org/abs/2612.15351)|null|
 |**2026-12-08**|**Noise Schedule Tuning for Flow Matching**|Maria-Florina Balcan et.al.|[2612.13634](http://arxiv.org/abs/2612.13634)|null|
 |**2026-12-08**|**MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation**|Ruizhang Xu et.al.|[2612.13372](http://arxiv.org/abs/2612.13372)|null|
 |**2026-12-08**|**PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience**|Shenghan Lin et.al.|[2612.13002](http://arxiv.org/abs/2612.13002)|null|
@@ -3265,5 +3285,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
