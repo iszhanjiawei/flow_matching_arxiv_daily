@@ -1,4 +1,4 @@
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models**|Amaia Cardiel et.al.|[2612.17896](http://arxiv.org/abs/2612.17896)|null|
 |**2026-12-10**|**Learning Acoustic Scene Decomposition**|Yiduo Hao et.al.|[2612.17263](http://arxiv.org/abs/2612.17263)|null|
 |**2026-12-10**|**Which SDE Does Bridge Matching Learn from Time Series?**|Onno Pfohl et.al.|[2612.17252](http://arxiv.org/abs/2612.17252)|null|
 |**2026-12-10**|**Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching**|Adhiraj Banerjee et.al.|[2612.17207](http://arxiv.org/abs/2612.17207)|null|
@@ -32,6 +33,8 @@
 |**2026-12-10**|**LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS**|Detai Xin et.al.|[2612.16022](http://arxiv.org/abs/2612.16022)|null|
 |**2026-12-10**|**Optimal Crystal Flow for Fast and Reliable Crystal Generation**|Seunghoon Yi et.al.|[2612.15987](http://arxiv.org/abs/2612.15987)|null|
 |**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
+|**2026-12-10**|**HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views**|Ahmad Yehia et.al.|[2612.17691](http://arxiv.org/abs/2612.17691)|null|
+|**2026-12-10**|**Detecting memorization in jet generative models with neural scaling laws**|Gregor Kasieczka et.al.|[2612.17524](http://arxiv.org/abs/2612.17524)|null|
 |**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Yeji Choi et.al.|[2612.15485](http://arxiv.org/abs/2612.15485)|null|
 |**2026-12-09**|**Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast**|Luchao Qi et.al.|[2612.15464](http://arxiv.org/abs/2612.15464)|null|
 |**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Fan Yang et.al.|[2612.15351](http://arxiv.org/abs/2612.15351)|null|
@@ -3286,5 +3289,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
