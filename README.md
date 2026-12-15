@@ -1,4 +1,4 @@
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Inverse Folding with Assignment Flow Matching**|François Rozet et.al.|[2612.22708](http://arxiv.org/abs/2612.22708)|null|
+|**2026-12-14**|**FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning**|Renye Yan et.al.|[2612.22433](http://arxiv.org/abs/2612.22433)|null|
+|**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|Dongyun Kang et.al.|[2612.22298](http://arxiv.org/abs/2612.22298)|null|
+|**2026-12-14**|**From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI**|Niklas Bubeck et.al.|[2612.22206](http://arxiv.org/abs/2612.22206)|null|
+|**2026-12-14**|**Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery**|Lican Kang et.al.|[2612.22091](http://arxiv.org/abs/2612.22091)|null|
+|**2026-12-14**|**MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports**|Teodora Spasojević et.al.|[2612.22081](http://arxiv.org/abs/2612.22081)|null|
+|**2026-12-14**|**An Interpretable and Invertible Structure-Chemistry Distance for Crystals**|Rogério Almeida Gouvêa et.al.|[2612.22052](http://arxiv.org/abs/2612.22052)|null|
+|**2026-12-14**|**Revisiting Exo2Ego in Robotics: Single-Step vs. Multi-Step Spatial Perspective Synthesis**|Mouad Abrini et.al.|[2612.21962](http://arxiv.org/abs/2612.21962)|null|
+|**2026-12-14**|**BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation**|Dongfu Song et.al.|[2612.21896](http://arxiv.org/abs/2612.21896)|null|
+|**2026-12-14**|**RACE: Refresh-Anchored Cache for Diffusion Acceleration**|Yu He et.al.|[2612.21869](http://arxiv.org/abs/2612.21869)|null|
+|**2026-12-14**|**End-to-end fast simulation of the ALICE Zero Degree Calorimeter using generative models**|Davide Fuligno et.al.|[2612.21803](http://arxiv.org/abs/2612.21803)|null|
+|**2026-12-14**|**Aligning Box Coordinates with Geometry for Generative Oriented Object Detection**|Chengfeng Liu et.al.|[2612.21767](http://arxiv.org/abs/2612.21767)|null|
+|**2026-12-14**|**CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models**|Dakai Wang et.al.|[2612.21666](http://arxiv.org/abs/2612.21666)|null|
+|**2026-12-14**|**PointLUT: Point-Conditioned Flow Matching for 3D LUT-Based Photorealistic Style Transfer**|Yifan Wang et.al.|[2612.21456](http://arxiv.org/abs/2612.21456)|null|
+|**2026-12-14**|**Class-Structured Optimal Transport Flow Matching for Joint Classification of Hyperspectral and LiDAR Data**|Zhao Yuechen et.al.|[2612.21439](http://arxiv.org/abs/2612.21439)|null|
+|**2026-12-13**|**"Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench**|Amrit Lal Singh et.al.|[2612.20742](http://arxiv.org/abs/2612.20742)|null|
+|**2026-12-13**|**Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model**|Jiahang Liu et.al.|[2612.20732](http://arxiv.org/abs/2612.20732)|null|
+|**2026-12-13**|**DuplexFlow: Projection-Guided Dual-Frame Flow Matching for RNA 3D Structure Generation**|Yujing Bian et.al.|[2612.20455](http://arxiv.org/abs/2612.20455)|null|
+|**2026-12-13**|**MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting**|Jiayang Wu et.al.|[2612.20403](http://arxiv.org/abs/2612.20403)|null|
+|**2026-12-12**|**Irodori-TTS v5 Technical Report**|Chihiro Arata et.al.|[2612.20156](http://arxiv.org/abs/2612.20156)|null|
 |**2026-12-11**|**MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models**|Amaia Cardiel et.al.|[2612.17896](http://arxiv.org/abs/2612.17896)|null|
 |**2026-12-10**|**Learning Acoustic Scene Decomposition**|Yiduo Hao et.al.|[2612.17263](http://arxiv.org/abs/2612.17263)|null|
 |**2026-12-10**|**Which SDE Does Bridge Matching Learn from Time Series?**|Onno Pfohl et.al.|[2612.17252](http://arxiv.org/abs/2612.17252)|null|
@@ -3289,5 +3309,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
