@@ -1,4 +1,4 @@
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,10 +14,23 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI**|Niklas Bubeck et.al.|[2612.22206](http://arxiv.org/abs/2612.22206)|null|
+|**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
+|**2026-12-15**|**FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI**|Shiran Yu et.al.|[2612.24425](http://arxiv.org/abs/2612.24425)|null|
+|**2026-12-15**|**Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification**|Pingping Zhang et.al.|[2612.24355](http://arxiv.org/abs/2612.24355)|null|
+|**2026-12-15**|**Optimal Rates for Distribution Learning with Flow Matching on Compact Domains**|Yuan Gao et.al.|[2612.24225](http://arxiv.org/abs/2612.24225)|null|
+|**2026-12-15**|**Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets**|Vitalii Bondar et.al.|[2612.24199](http://arxiv.org/abs/2612.24199)|null|
+|**2026-12-15**|**Delay-Doppler-Aware Latent Flow Matching for Time-Varying Underwater Acoustic Channel Generation and Replay**|Wenxu Bi et.al.|[2612.24006](http://arxiv.org/abs/2612.24006)|null|
+|**2026-12-15**|**Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection**|Kan Wei et.al.|[2612.23991](http://arxiv.org/abs/2612.23991)|null|
+|**2026-12-15**|**ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking**|Sai Li et.al.|[2612.23959](http://arxiv.org/abs/2612.23959)|null|
+|**2026-12-15**|**IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation**|Ling Cheng et.al.|[2612.23917](http://arxiv.org/abs/2612.23917)|null|
+|**2026-12-15**|**Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL**|Xike Zhang et.al.|[2612.23778](http://arxiv.org/abs/2612.23778)|null|
+|**2026-12-15**|**DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG**|Moritz Nicolas Andres et.al.|[2612.23737](http://arxiv.org/abs/2612.23737)|null|
+|**2026-12-15**|**R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design**|Qiaochu Xing et.al.|[2612.23698](http://arxiv.org/abs/2612.23698)|null|
+|**2026-12-15**|**TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders**|Pranav Asthana et.al.|[2612.23633](http://arxiv.org/abs/2612.23633)|null|
 |**2026-12-14**|**Inverse Folding with Assignment Flow Matching**|François Rozet et.al.|[2612.22708](http://arxiv.org/abs/2612.22708)|null|
 |**2026-12-14**|**FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning**|Renye Yan et.al.|[2612.22433](http://arxiv.org/abs/2612.22433)|null|
 |**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|Dongyun Kang et.al.|[2612.22298](http://arxiv.org/abs/2612.22298)|null|
-|**2026-12-14**|**From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI**|Niklas Bubeck et.al.|[2612.22206](http://arxiv.org/abs/2612.22206)|null|
 |**2026-12-14**|**Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery**|Lican Kang et.al.|[2612.22091](http://arxiv.org/abs/2612.22091)|null|
 |**2026-12-14**|**MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports**|Teodora Spasojević et.al.|[2612.22081](http://arxiv.org/abs/2612.22081)|null|
 |**2026-12-14**|**An Interpretable and Invertible Structure-Chemistry Distance for Crystals**|Rogério Almeida Gouvêa et.al.|[2612.22052](http://arxiv.org/abs/2612.22052)|null|
@@ -29,6 +42,7 @@
 |**2026-12-14**|**CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models**|Dakai Wang et.al.|[2612.21666](http://arxiv.org/abs/2612.21666)|null|
 |**2026-12-14**|**PointLUT: Point-Conditioned Flow Matching for 3D LUT-Based Photorealistic Style Transfer**|Yifan Wang et.al.|[2612.21456](http://arxiv.org/abs/2612.21456)|null|
 |**2026-12-14**|**Class-Structured Optimal Transport Flow Matching for Joint Classification of Hyperspectral and LiDAR Data**|Zhao Yuechen et.al.|[2612.21439](http://arxiv.org/abs/2612.21439)|null|
+|**2026-12-14**|**Every Pose That Fits: Registering Close-Range Partial Views**|Elias De Smijter et.al.|[2612.23420](http://arxiv.org/abs/2612.23420)|null|
 |**2026-12-13**|**"Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench**|Amrit Lal Singh et.al.|[2612.20742](http://arxiv.org/abs/2612.20742)|null|
 |**2026-12-13**|**Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model**|Jiahang Liu et.al.|[2612.20732](http://arxiv.org/abs/2612.20732)|null|
 |**2026-12-13**|**DuplexFlow: Projection-Guided Dual-Frame Flow Matching for RNA 3D Structure Generation**|Yujing Bian et.al.|[2612.20455](http://arxiv.org/abs/2612.20455)|null|
@@ -3309,5 +3323,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
