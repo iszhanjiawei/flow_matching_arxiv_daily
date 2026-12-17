@@ -17,6 +17,13 @@
 |**2026-12-16**|**Iterating semi-discrete JKO steps by stochastic approximation**|Thomas O. Gallou{ë}t et.al.|[2612.26235](http://arxiv.org/abs/2612.26235)|null|
 |**2026-12-16**|**RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising**|Kaifeng Pang et.al.|[2612.25853](http://arxiv.org/abs/2612.25853)|null|
 |**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Litao Liu et.al.|[2612.25728](http://arxiv.org/abs/2612.25728)|null|
+|**2026-12-16**|**Gauge Freedom as a Numerical Design Variable**|Christian L. Hines et.al.|[2612.26990](http://arxiv.org/abs/2612.26990)|null|
+|**2026-12-16**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Shiqin Nie et.al.|[2612.26939](http://arxiv.org/abs/2612.26939)|null|
+|**2026-12-16**|**Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control**|Qihang Chen et.al.|[2612.26909](http://arxiv.org/abs/2612.26909)|null|
+|**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Zhonghao Yan et.al.|[2612.26675](http://arxiv.org/abs/2612.26675)|null|
+|**2026-12-16**|**Panova 1.0: A Foundation Model for Panoramic Image Generation**|Xinliang Wang et.al.|[2612.26631](http://arxiv.org/abs/2612.26631)|null|
+|**2026-12-16**|**Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series**|Michail Spitieris et.al.|[2612.26460](http://arxiv.org/abs/2612.26460)|null|
+|**2026-12-16**|**FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation**|Jiahao Pi et.al.|[2612.26436](http://arxiv.org/abs/2612.26436)|null|
 |**2026-12-15**|**From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI**|Niklas Bubeck et.al.|[2612.22206](http://arxiv.org/abs/2612.22206)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI**|Shiran Yu et.al.|[2612.24425](http://arxiv.org/abs/2612.24425)|null|
@@ -32,6 +39,7 @@
 |**2026-12-15**|**R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design**|Qiaochu Xing et.al.|[2612.23698](http://arxiv.org/abs/2612.23698)|null|
 |**2026-12-15**|**TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders**|Pranav Asthana et.al.|[2612.23633](http://arxiv.org/abs/2612.23633)|null|
 |**2026-12-15**|**Privacy risks and glycaemic fidelity of synthetic continuous glucose monitoring data**|Ling Cheng et.al.|[2612.25773](http://arxiv.org/abs/2612.25773)|null|
+|**2026-12-15**|**FreeFlow: Reference-Free Flow Matching for Proton-Proton Hadronic Event Generation, Joint Conformal Uncertainty, and Bayesian Cross-Section Inference**|Yuhao Peng et.al.|[2612.26690](http://arxiv.org/abs/2612.26690)|null|
 |**2026-12-14**|**Inverse Folding with Assignment Flow Matching**|François Rozet et.al.|[2612.22708](http://arxiv.org/abs/2612.22708)|null|
 |**2026-12-14**|**FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning**|Renye Yan et.al.|[2612.22433](http://arxiv.org/abs/2612.22433)|null|
 |**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|Dongyun Kang et.al.|[2612.22298](http://arxiv.org/abs/2612.22298)|null|
