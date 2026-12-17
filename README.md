@@ -1,4 +1,4 @@
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Iterating semi-discrete JKO steps by stochastic approximation**|Thomas O. Gallou{ë}t et.al.|[2612.26235](http://arxiv.org/abs/2612.26235)|null|
+|**2026-12-16**|**RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising**|Kaifeng Pang et.al.|[2612.25853](http://arxiv.org/abs/2612.25853)|null|
+|**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Litao Liu et.al.|[2612.25728](http://arxiv.org/abs/2612.25728)|null|
 |**2026-12-15**|**From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI**|Niklas Bubeck et.al.|[2612.22206](http://arxiv.org/abs/2612.22206)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI**|Shiran Yu et.al.|[2612.24425](http://arxiv.org/abs/2612.24425)|null|
@@ -28,6 +31,7 @@
 |**2026-12-15**|**DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG**|Moritz Nicolas Andres et.al.|[2612.23737](http://arxiv.org/abs/2612.23737)|null|
 |**2026-12-15**|**R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design**|Qiaochu Xing et.al.|[2612.23698](http://arxiv.org/abs/2612.23698)|null|
 |**2026-12-15**|**TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders**|Pranav Asthana et.al.|[2612.23633](http://arxiv.org/abs/2612.23633)|null|
+|**2026-12-15**|**Privacy risks and glycaemic fidelity of synthetic continuous glucose monitoring data**|Ling Cheng et.al.|[2612.25773](http://arxiv.org/abs/2612.25773)|null|
 |**2026-12-14**|**Inverse Folding with Assignment Flow Matching**|François Rozet et.al.|[2612.22708](http://arxiv.org/abs/2612.22708)|null|
 |**2026-12-14**|**FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning**|Renye Yan et.al.|[2612.22433](http://arxiv.org/abs/2612.22433)|null|
 |**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|Dongyun Kang et.al.|[2612.22298](http://arxiv.org/abs/2612.22298)|null|
@@ -3323,5 +3327,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
