@@ -1,4 +1,4 @@
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,16 +14,25 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Gauge Freedom as a Numerical Design Variable in Generative Dynamics**|Christian L. Hines et.al.|[2612.26990](http://arxiv.org/abs/2612.26990)|null|
+|**2026-12-17**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Shiqin Nie et.al.|[2612.26939](http://arxiv.org/abs/2612.26939)|null|
+|**2026-12-17**|**Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits**|Ashutosh Soni et.al.|[2612.28430](http://arxiv.org/abs/2612.28430)|null|
+|**2026-12-17**|**Rollout Endpoint Supervision for Image and Video Generation with Flow Matching**|Zhihan Gao et.al.|[2612.28260](http://arxiv.org/abs/2612.28260)|null|
+|**2026-12-17**|**Photonic Flow Matching**|Nanxing Chen et.al.|[2612.28158](http://arxiv.org/abs/2612.28158)|null|
+|**2026-12-17**|**One Flow, Two Tasks: Direct Classification from Class-Structured Flow Matching**|Mshari Alsirhni et.al.|[2612.28154](http://arxiv.org/abs/2612.28154)|null|
+|**2026-12-17**|**MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention**|Huimin Liu et.al.|[2612.27995](http://arxiv.org/abs/2612.27995)|null|
+|**2026-12-17**|**Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies**|Zesen Wang et.al.|[2612.27871](http://arxiv.org/abs/2612.27871)|null|
+|**2026-12-17**|**Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks**|Yunxiao Liang et.al.|[2612.27854](http://arxiv.org/abs/2612.27854)|null|
+|**2026-12-17**|**A conditional flow matching model for heterogeneous catalyst design**|Dean M. Sweeney et.al.|[2612.27756](http://arxiv.org/abs/2612.27756)|null|
 |**2026-12-16**|**Iterating semi-discrete JKO steps by stochastic approximation**|Thomas O. Gallou{ë}t et.al.|[2612.26235](http://arxiv.org/abs/2612.26235)|null|
 |**2026-12-16**|**RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising**|Kaifeng Pang et.al.|[2612.25853](http://arxiv.org/abs/2612.25853)|null|
 |**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Litao Liu et.al.|[2612.25728](http://arxiv.org/abs/2612.25728)|null|
-|**2026-12-16**|**Gauge Freedom as a Numerical Design Variable**|Christian L. Hines et.al.|[2612.26990](http://arxiv.org/abs/2612.26990)|null|
-|**2026-12-16**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Shiqin Nie et.al.|[2612.26939](http://arxiv.org/abs/2612.26939)|null|
 |**2026-12-16**|**Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control**|Qihang Chen et.al.|[2612.26909](http://arxiv.org/abs/2612.26909)|null|
 |**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Zhonghao Yan et.al.|[2612.26675](http://arxiv.org/abs/2612.26675)|null|
 |**2026-12-16**|**Panova 1.0: A Foundation Model for Panoramic Image Generation**|Xinliang Wang et.al.|[2612.26631](http://arxiv.org/abs/2612.26631)|null|
 |**2026-12-16**|**Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series**|Michail Spitieris et.al.|[2612.26460](http://arxiv.org/abs/2612.26460)|null|
 |**2026-12-16**|**FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation**|Jiahao Pi et.al.|[2612.26436](http://arxiv.org/abs/2612.26436)|null|
+|**2026-12-16**|**Blind audio effects estimation with parameter-domain flow matching**|Tancrède Martinez et.al.|[2612.27650](http://arxiv.org/abs/2612.27650)|null|
 |**2026-12-15**|**From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI**|Niklas Bubeck et.al.|[2612.22206](http://arxiv.org/abs/2612.22206)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI**|Shiran Yu et.al.|[2612.24425](http://arxiv.org/abs/2612.24425)|null|
@@ -3335,5 +3344,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
