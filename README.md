@@ -24,6 +24,16 @@
 |**2026-12-17**|**Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies**|Zesen Wang et.al.|[2612.27871](http://arxiv.org/abs/2612.27871)|null|
 |**2026-12-17**|**Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks**|Yunxiao Liang et.al.|[2612.27854](http://arxiv.org/abs/2612.27854)|null|
 |**2026-12-17**|**A conditional flow matching model for heterogeneous catalyst design**|Dean M. Sweeney et.al.|[2612.27756](http://arxiv.org/abs/2612.27756)|null|
+|**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
+|**2026-12-17**|**LatentSurflo: Generative Model of Consistent 3D Surface Flows**|Antoine Guédon et.al.|[2612.29386](http://arxiv.org/abs/2612.29386)|null|
+|**2026-12-17**|**SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation**|Hao Chen et.al.|[2612.29342](http://arxiv.org/abs/2612.29342)|null|
+|**2026-12-17**|**CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image**|Paul Borne Pons et.al.|[2612.29328](http://arxiv.org/abs/2612.29328)|null|
+|**2026-12-17**|**Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving**|Yuxiao Chen et.al.|[2612.29249](http://arxiv.org/abs/2612.29249)|null|
+|**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037](http://arxiv.org/abs/2612.29037)|null|
+|**2026-12-17**|**Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies**|Xuefeng Wang et.al.|[2612.28806](http://arxiv.org/abs/2612.28806)|null|
+|**2026-12-17**|**Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation**|Ke Guo et.al.|[2612.28604](http://arxiv.org/abs/2612.28604)|null|
+|**2026-12-17**|**An Observation-Constrained Flow-Matching Solver for 3D Seismic Data Reconstruction**|Xinyang Wang et.al.|[2612.28541](http://arxiv.org/abs/2612.28541)|null|
+|**2026-12-17**|**CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model**|Xin Wen et.al.|[2612.28519](http://arxiv.org/abs/2612.28519)|null|
 |**2026-12-16**|**Iterating semi-discrete JKO steps by stochastic approximation**|Thomas O. Gallou{ë}t et.al.|[2612.26235](http://arxiv.org/abs/2612.26235)|null|
 |**2026-12-16**|**RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising**|Kaifeng Pang et.al.|[2612.25853](http://arxiv.org/abs/2612.25853)|null|
 |**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Litao Liu et.al.|[2612.25728](http://arxiv.org/abs/2612.25728)|null|
