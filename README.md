@@ -22,6 +22,10 @@
 |**2026-12-18**|**Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry**|Tai Hyoung Rhee et.al.|[2612.30001](http://arxiv.org/abs/2612.30001)|null|
 |**2026-12-18**|**MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics**|Yuming Zeng et.al.|[2612.29944](http://arxiv.org/abs/2612.29944)|null|
 |**2026-12-18**|**EventVLA: Where Actions Meet the World**|Dian Zhou et.al.|[2612.29910](http://arxiv.org/abs/2612.29910)|null|
+|**2026-12-18**|**ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland**|Shivanshi Asthana et.al.|[2612.31163](http://arxiv.org/abs/2612.31163)|null|
+|**2026-12-18**|**WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells**|Sui Wang et.al.|[2612.31067](http://arxiv.org/abs/2612.31067)|null|
+|**2026-12-18**|**A Bias-Variance Perspective on Diffusion Models and Flow Matching**|Riya Danait et.al.|[2612.30701](http://arxiv.org/abs/2612.30701)|null|
+|**2026-12-18**|**Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models**|Bofang Jia et.al.|[2612.30686](http://arxiv.org/abs/2612.30686)|null|
 |**2026-12-17**|**Gauge Freedom as a Numerical Design Variable in Generative Dynamics**|Christian L. Hines et.al.|[2612.26990](http://arxiv.org/abs/2612.26990)|null|
 |**2026-12-17**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Shiqin Nie et.al.|[2612.26939](http://arxiv.org/abs/2612.26939)|null|
 |**2026-12-17**|**Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits**|Ashutosh Soni et.al.|[2612.28430](http://arxiv.org/abs/2612.28430)|null|
