@@ -1,4 +1,4 @@
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**|Yi Zhang et.al.|[2612.30448](http://arxiv.org/abs/2612.30448)|null|
+|**2026-12-18**|**Do 3D Molecular Samplers Need a Neural Network Output at Every Step?**|Xudong Xu et.al.|[2612.30296](http://arxiv.org/abs/2612.30296)|null|
+|**2026-12-18**|**RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction**|Hao Ma et.al.|[2612.30088](http://arxiv.org/abs/2612.30088)|null|
+|**2026-12-18**|**TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models**|Chaoyi Liu et.al.|[2612.30045](http://arxiv.org/abs/2612.30045)|null|
+|**2026-12-18**|**Personalized Content Generation as Preference Distribution Completion**|Zhewei Li et.al.|[2612.30034](http://arxiv.org/abs/2612.30034)|null|
+|**2026-12-18**|**Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry**|Tai Hyoung Rhee et.al.|[2612.30001](http://arxiv.org/abs/2612.30001)|null|
+|**2026-12-18**|**MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics**|Yuming Zeng et.al.|[2612.29944](http://arxiv.org/abs/2612.29944)|null|
+|**2026-12-18**|**EventVLA: Where Actions Meet the World**|Dian Zhou et.al.|[2612.29910](http://arxiv.org/abs/2612.29910)|null|
 |**2026-12-17**|**Gauge Freedom as a Numerical Design Variable in Generative Dynamics**|Christian L. Hines et.al.|[2612.26990](http://arxiv.org/abs/2612.26990)|null|
 |**2026-12-17**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Shiqin Nie et.al.|[2612.26939](http://arxiv.org/abs/2612.26939)|null|
 |**2026-12-17**|**Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits**|Ashutosh Soni et.al.|[2612.28430](http://arxiv.org/abs/2612.28430)|null|
@@ -3354,5 +3362,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
