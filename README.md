@@ -14,8 +14,22 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**States Before Pixels: Large-scale Text-to-Video Generation in Representation Space**|Tianxing Wu et.al.|[2612.35523](http://arxiv.org/abs/2612.35523)|null|
+|**2026-12-21**|**Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies**|Keqin Wang et.al.|[2612.35371](http://arxiv.org/abs/2612.35371)|null|
+|**2026-12-21**|**FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching**|Carlos Jiménez-Farfán et.al.|[2612.35292](http://arxiv.org/abs/2612.35292)|null|
+|**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237](http://arxiv.org/abs/2612.35237)|null|
+|**2026-12-21**|**Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis**|Liangyu Yuan et.al.|[2612.35009](http://arxiv.org/abs/2612.35009)|null|
+|**2026-12-21**|**VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers**|Lai Wei et.al.|[2612.34255](http://arxiv.org/abs/2612.34255)|null|
+|**2026-12-21**|**Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery**|Junyu Long et.al.|[2612.34207](http://arxiv.org/abs/2612.34207)|null|
+|**2026-12-21**|**FlowVQ: A Flow-based Speech Quantification and Reconstruction Method for Neural Codec in Speech Communication**|Yifan Liao et.al.|[2612.34177](http://arxiv.org/abs/2612.34177)|null|
+|**2026-12-21**|**Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving**|Zhiguo Zhao et.al.|[2612.34088](http://arxiv.org/abs/2612.34088)|null|
+|**2026-12-21**|**Beyond Nominal Payload: Flow-Matching based Robotic Trajectory Generation with Payload Conditioning**|Yusen Wan et.al.|[2612.33783](http://arxiv.org/abs/2612.33783)|null|
 |**2026-12-20**|**CLEAR: Combining Scene Changes and Action Trajectories for Robot Control**|Jingxin Wang et.al.|[2612.33052](http://arxiv.org/abs/2612.33052)|null|
 |**2026-12-20**|**BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy**|Si-Tong Wei et.al.|[2612.33031](http://arxiv.org/abs/2612.33031)|null|
+|**2026-12-20**|**FlowFloor: Flow Matching with Informed Initial Distribution and Curriculum Learning for VLSI Floorplanning**|Miquel Alberti-Binimelis et.al.|[2612.33737](http://arxiv.org/abs/2612.33737)|null|
+|**2026-12-20**|**No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies**|Zirui Li et.al.|[2612.33472](http://arxiv.org/abs/2612.33472)|null|
+|**2026-12-20**|**WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models**|Weiqi Li et.al.|[2612.33332](http://arxiv.org/abs/2612.33332)|null|
+|**2026-12-20**|**MatVLA: Material Knowledge to Action in Vision-Language-Action Models**|Minjoo Kim et.al.|[2612.33271](http://arxiv.org/abs/2612.33271)|null|
 |**2026-12-19**|**Caladan: Multimodal 3D World Generation**|Amogh Joshi et.al.|[2612.32502](http://arxiv.org/abs/2612.32502)|null|
 |**2026-12-19**|**VoronoiFlow: Diverse yet Realistic Human Motion Prediction via Multi-Hypothesis Flow Matching**|Cecilia Curreli et.al.|[2612.32426](http://arxiv.org/abs/2612.32426)|null|
 |**2026-12-19**|**Flow-matching Augmentation for Class-imbalanced ECG Classification on PTB-XL**|Vitalii Bondar et.al.|[2612.32190](http://arxiv.org/abs/2612.32190)|null|
