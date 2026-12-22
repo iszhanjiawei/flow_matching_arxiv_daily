@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-20**|**CLEAR: Combining Scene Changes and Action Trajectories for Robot Control**|Jingxin Wang et.al.|[2612.33052](http://arxiv.org/abs/2612.33052)|null|
+|**2026-12-20**|**BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy**|Si-Tong Wei et.al.|[2612.33031](http://arxiv.org/abs/2612.33031)|null|
+|**2026-12-19**|**Caladan: Multimodal 3D World Generation**|Amogh Joshi et.al.|[2612.32502](http://arxiv.org/abs/2612.32502)|null|
+|**2026-12-19**|**VoronoiFlow: Diverse yet Realistic Human Motion Prediction via Multi-Hypothesis Flow Matching**|Cecilia Curreli et.al.|[2612.32426](http://arxiv.org/abs/2612.32426)|null|
+|**2026-12-19**|**Flow-matching Augmentation for Class-imbalanced ECG Classification on PTB-XL**|Vitalii Bondar et.al.|[2612.32190](http://arxiv.org/abs/2612.32190)|null|
+|**2026-12-19**|**Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation**|Yu Liu et.al.|[2612.32184](http://arxiv.org/abs/2612.32184)|null|
+|**2026-12-19**|**STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples**|Md Sajid Ahmed et.al.|[2612.32024](http://arxiv.org/abs/2612.32024)|null|
+|**2026-12-19**|**I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation**|Shivani Kamtikar et.al.|[2612.31969](http://arxiv.org/abs/2612.31969)|null|
+|**2026-12-19**|**FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation**|Haowei Hua et.al.|[2612.31873](http://arxiv.org/abs/2612.31873)|null|
+|**2026-12-19**|**One-Step Generalization in Continuous Flows for Categorical Data**|Manan Agarwal et.al.|[2612.31842](http://arxiv.org/abs/2612.31842)|null|
 |**2026-12-18**|**PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**|Yi Zhang et.al.|[2612.30448](http://arxiv.org/abs/2612.30448)|null|
 |**2026-12-18**|**Do 3D Molecular Samplers Need a Neural Network Output at Every Step?**|Xudong Xu et.al.|[2612.30296](http://arxiv.org/abs/2612.30296)|null|
 |**2026-12-18**|**RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction**|Hao Ma et.al.|[2612.30088](http://arxiv.org/abs/2612.30088)|null|
@@ -26,6 +36,7 @@
 |**2026-12-18**|**WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells**|Sui Wang et.al.|[2612.31067](http://arxiv.org/abs/2612.31067)|null|
 |**2026-12-18**|**A Bias-Variance Perspective on Diffusion Models and Flow Matching**|Riya Danait et.al.|[2612.30701](http://arxiv.org/abs/2612.30701)|null|
 |**2026-12-18**|**Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models**|Bofang Jia et.al.|[2612.30686](http://arxiv.org/abs/2612.30686)|null|
+|**2026-12-18**|**Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields**|Emil Hovad et.al.|[2612.31495](http://arxiv.org/abs/2612.31495)|null|
 |**2026-12-17**|**Gauge Freedom as a Numerical Design Variable in Generative Dynamics**|Christian L. Hines et.al.|[2612.26990](http://arxiv.org/abs/2612.26990)|null|
 |**2026-12-17**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Shiqin Nie et.al.|[2612.26939](http://arxiv.org/abs/2612.26939)|null|
 |**2026-12-17**|**Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits**|Ashutosh Soni et.al.|[2612.28430](http://arxiv.org/abs/2612.28430)|null|
@@ -3366,5 +3377,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
