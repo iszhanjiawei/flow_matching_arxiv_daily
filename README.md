@@ -1,4 +1,4 @@
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,16 +14,28 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis**|Liangyu Yuan et.al.|[2612.35009](http://arxiv.org/abs/2612.35009)|null|
+|**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079](http://arxiv.org/abs/2612.37079)|null|
+|**2026-12-22**|**Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers**|Sihyeon Ha et.al.|[2612.36351](http://arxiv.org/abs/2612.36351)|null|
+|**2026-12-22**|**FLEX: Online Polygon Exploration on Grids via Flow Matching**|Piyush Kumar et.al.|[2612.36295](http://arxiv.org/abs/2612.36295)|null|
+|**2026-12-22**|**Does deterministic inversion of diffusion models reproduce human brightness illusions?**|Naoyuki Awano et.al.|[2612.36202](http://arxiv.org/abs/2612.36202)|null|
+|**2026-12-22**|**DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation**|Di Wu et.al.|[2612.36161](http://arxiv.org/abs/2612.36161)|null|
+|**2026-12-22**|**Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**|Donghwan Kim et.al.|[2612.36153](http://arxiv.org/abs/2612.36153)|null|
 |**2026-12-21**|**States Before Pixels: Large-scale Text-to-Video Generation in Representation Space**|Tianxing Wu et.al.|[2612.35523](http://arxiv.org/abs/2612.35523)|null|
 |**2026-12-21**|**Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies**|Keqin Wang et.al.|[2612.35371](http://arxiv.org/abs/2612.35371)|null|
 |**2026-12-21**|**FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching**|Carlos Jiménez-Farfán et.al.|[2612.35292](http://arxiv.org/abs/2612.35292)|null|
 |**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237](http://arxiv.org/abs/2612.35237)|null|
-|**2026-12-21**|**Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis**|Liangyu Yuan et.al.|[2612.35009](http://arxiv.org/abs/2612.35009)|null|
 |**2026-12-21**|**VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers**|Lai Wei et.al.|[2612.34255](http://arxiv.org/abs/2612.34255)|null|
 |**2026-12-21**|**Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery**|Junyu Long et.al.|[2612.34207](http://arxiv.org/abs/2612.34207)|null|
 |**2026-12-21**|**FlowVQ: A Flow-based Speech Quantification and Reconstruction Method for Neural Codec in Speech Communication**|Yifan Liao et.al.|[2612.34177](http://arxiv.org/abs/2612.34177)|null|
 |**2026-12-21**|**Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving**|Zhiguo Zhao et.al.|[2612.34088](http://arxiv.org/abs/2612.34088)|null|
 |**2026-12-21**|**Beyond Nominal Payload: Flow-Matching based Robotic Trajectory Generation with Payload Conditioning**|Yusen Wan et.al.|[2612.33783](http://arxiv.org/abs/2612.33783)|null|
+|**2026-12-21**|**One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection**|Surya Subramani et.al.|[2612.35993](http://arxiv.org/abs/2612.35993)|null|
+|**2026-12-21**|**Measuring the Value of Interaction Modeling in Human Trajectory Prediction**|Andrew Stratton et.al.|[2612.35890](http://arxiv.org/abs/2612.35890)|null|
+|**2026-12-21**|**Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching**|Gabriel della Maggiora et.al.|[2612.35874](http://arxiv.org/abs/2612.35874)|null|
+|**2026-12-21**|**Arrow Flow Matching for Reaction Mechanisms**|Milan Papež et.al.|[2612.35855](http://arxiv.org/abs/2612.35855)|null|
+|**2026-12-21**|**From Adaptive Filtering to Diffusion Models on Natural Image Manifolds: A Primer**|Peyman Milanfar et.al.|[2612.35771](http://arxiv.org/abs/2612.35771)|null|
+|**2026-12-21**|**MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation**|Yangyang Xu et.al.|[2612.35659](http://arxiv.org/abs/2612.35659)|null|
 |**2026-12-20**|**CLEAR: Combining Scene Changes and Action Trajectories for Robot Control**|Jingxin Wang et.al.|[2612.33052](http://arxiv.org/abs/2612.33052)|null|
 |**2026-12-20**|**BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy**|Si-Tong Wei et.al.|[2612.33031](http://arxiv.org/abs/2612.33031)|null|
 |**2026-12-20**|**FlowFloor: Flow Matching with Informed Initial Distribution and Curriculum Learning for VLSI Floorplanning**|Miquel Alberti-Binimelis et.al.|[2612.33737](http://arxiv.org/abs/2612.33737)|null|
@@ -3391,5 +3403,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
