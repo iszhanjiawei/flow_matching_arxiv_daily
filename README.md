@@ -21,6 +21,13 @@
 |**2026-12-22**|**Does deterministic inversion of diffusion models reproduce human brightness illusions?**|Naoyuki Awano et.al.|[2612.36202](http://arxiv.org/abs/2612.36202)|null|
 |**2026-12-22**|**DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation**|Di Wu et.al.|[2612.36161](http://arxiv.org/abs/2612.36161)|null|
 |**2026-12-22**|**Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**|Donghwan Kim et.al.|[2612.36153](http://arxiv.org/abs/2612.36153)|null|
+|**2026-12-22**|**EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations**|Kyungwon Cho et.al.|[2612.37754](http://arxiv.org/abs/2612.37754)|null|
+|**2026-12-22**|**Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation**|Chengkai Liu et.al.|[2612.37739](http://arxiv.org/abs/2612.37739)|null|
+|**2026-12-22**|**Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models**|Yansong Zhu et.al.|[2612.37707](http://arxiv.org/abs/2612.37707)|null|
+|**2026-12-22**|**PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh**|Di Wu et.al.|[2612.37657](http://arxiv.org/abs/2612.37657)|null|
+|**2026-12-22**|**AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration**|Junan Zhang et.al.|[2612.37562](http://arxiv.org/abs/2612.37562)|null|
+|**2026-12-22**|**Distributed sequential simulation-based inference for massive black hole binaries**|Huifang Lyu et.al.|[2612.37416](http://arxiv.org/abs/2612.37416)|null|
+|**2026-12-22**|**Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization**|Xiaoxi Kong et.al.|[2612.37383](http://arxiv.org/abs/2612.37383)|null|
 |**2026-12-21**|**States Before Pixels: Large-scale Text-to-Video Generation in Representation Space**|Tianxing Wu et.al.|[2612.35523](http://arxiv.org/abs/2612.35523)|null|
 |**2026-12-21**|**Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies**|Keqin Wang et.al.|[2612.35371](http://arxiv.org/abs/2612.35371)|null|
 |**2026-12-21**|**FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching**|Carlos Jiménez-Farfán et.al.|[2612.35292](http://arxiv.org/abs/2612.35292)|null|
