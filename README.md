@@ -14,6 +14,20 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Lennart Röstel et.al.|[2612.39744](http://arxiv.org/abs/2612.39744)|null|
+|**2026-12-23**|**TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation**|Xingting Li et.al.|[2612.39639](http://arxiv.org/abs/2612.39639)|null|
+|**2026-12-23**|**Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation**|Kunyi Tang et.al.|[2612.39328](http://arxiv.org/abs/2612.39328)|null|
+|**2026-12-23**|**Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot**|Zeyad Asayed et.al.|[2612.38800](http://arxiv.org/abs/2612.38800)|null|
+|**2026-12-23**|**LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming**|Xin Jin et.al.|[2612.38755](http://arxiv.org/abs/2612.38755)|null|
+|**2026-12-23**|**Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease**|Saurav Dosi et.al.|[2612.38638](http://arxiv.org/abs/2612.38638)|null|
+|**2026-12-23**|**VOX: Language Models Speak in Waveforms**|Albert Du et.al.|[2612.38633](http://arxiv.org/abs/2612.38633)|null|
+|**2026-12-23**|**Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning**|Wuhao Wang et.al.|[2612.38580](http://arxiv.org/abs/2612.38580)|null|
+|**2026-12-23**|**Probing Phase Transitions from Sparse Spin Configuration Data with Categorical Flow Matching**|Hsuan-Yu Wu et.al.|[2612.38525](http://arxiv.org/abs/2612.38525)|null|
+|**2026-12-23**|**GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps**|Kai Kuang et.al.|[2612.38481](http://arxiv.org/abs/2612.38481)|null|
+|**2026-12-23**|**Generative Co-Design for Soft-Body Locomotion**|Qiuan Yang et.al.|[2612.38439](http://arxiv.org/abs/2612.38439)|null|
+|**2026-12-23**|**Transductive Generative Modeling: Learning Robot Policies that can Extend to Unseen Conditions**|Yating Lin et.al.|[2612.38386](http://arxiv.org/abs/2612.38386)|null|
+|**2026-12-23**|**HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation**|Boyang Cai et.al.|[2612.38369](http://arxiv.org/abs/2612.38369)|null|
+|**2026-12-23**|**RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching**|Navid Hassan Zadeh et.al.|[2612.38131](http://arxiv.org/abs/2612.38131)|null|
 |**2026-12-22**|**Analyzing and Stabilizing Classifier Score Distillation for Text-to-Image Synthesis**|Liangyu Yuan et.al.|[2612.35009](http://arxiv.org/abs/2612.35009)|null|
 |**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079](http://arxiv.org/abs/2612.37079)|null|
 |**2026-12-22**|**Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers**|Sihyeon Ha et.al.|[2612.36351](http://arxiv.org/abs/2612.36351)|null|
@@ -28,6 +42,9 @@
 |**2026-12-22**|**AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration**|Junan Zhang et.al.|[2612.37562](http://arxiv.org/abs/2612.37562)|null|
 |**2026-12-22**|**Distributed sequential simulation-based inference for massive black hole binaries**|Huifang Lyu et.al.|[2612.37416](http://arxiv.org/abs/2612.37416)|null|
 |**2026-12-22**|**Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization**|Xiaoxi Kong et.al.|[2612.37383](http://arxiv.org/abs/2612.37383)|null|
+|**2026-12-22**|**Higher-order Lie group solvers for protein backbone generative models**|Barbora Barancikova et.al.|[2612.37989](http://arxiv.org/abs/2612.37989)|null|
+|**2026-12-22**|**Generative sea ice forecasting with data-driven weather ensembles**|Andrew McDonald et.al.|[2612.37961](http://arxiv.org/abs/2612.37961)|null|
+|**2026-12-22**|**AISBridge: Vessel Trajectory Imputation Using Stochastic Bridges**|Maksym Zhenirovskyy et.al.|[2612.37944](http://arxiv.org/abs/2612.37944)|null|
 |**2026-12-21**|**States Before Pixels: Large-scale Text-to-Video Generation in Representation Space**|Tianxing Wu et.al.|[2612.35523](http://arxiv.org/abs/2612.35523)|null|
 |**2026-12-21**|**Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies**|Keqin Wang et.al.|[2612.35371](http://arxiv.org/abs/2612.35371)|null|
 |**2026-12-21**|**FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching**|Carlos Jiménez-Farfán et.al.|[2612.35292](http://arxiv.org/abs/2612.35292)|null|
