@@ -17,6 +17,15 @@
 |**2026-12-24**|**R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation**|Yiqi Deng et.al.|[2612.40741](http://arxiv.org/abs/2612.40741)|null|
 |**2026-12-24**|**ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation**|Junmin Gong et.al.|[2612.40640](http://arxiv.org/abs/2612.40640)|null|
 |**2026-12-24**|**JASPER: Joint Action-State Prediction with Embedding Regularization**|Akash Karnatak et.al.|[2612.40588](http://arxiv.org/abs/2612.40588)|null|
+|**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](http://arxiv.org/abs/2612.41454)|null|
+|**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](http://arxiv.org/abs/2612.41449)|null|
+|**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
+|**2026-12-24**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularize**|Om Govind Jha et.al.|[2612.41405](http://arxiv.org/abs/2612.41405)|null|
+|**2026-12-24**|**Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning**|Jiaqi Wen et.al.|[2612.41298](http://arxiv.org/abs/2612.41298)|null|
+|**2026-12-24**|**WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity**|Man Jiang et.al.|[2612.41293](http://arxiv.org/abs/2612.41293)|null|
+|**2026-12-24**|**PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models**|Lngel Kyo et.al.|[2612.41052](http://arxiv.org/abs/2612.41052)|null|
+|**2026-12-24**|**Correcting Stochastic Sampling in Coupled Flow Matching**|Yingzhen Zhang et.al.|[2612.40989](http://arxiv.org/abs/2612.40989)|null|
+|**2026-12-24**|**Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction**|Qiming He et.al.|[2612.40915](http://arxiv.org/abs/2612.40915)|null|
 |**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Lennart Röstel et.al.|[2612.39744](http://arxiv.org/abs/2612.39744)|null|
 |**2026-12-23**|**TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation**|Xingting Li et.al.|[2612.39639](http://arxiv.org/abs/2612.39639)|null|
 |**2026-12-23**|**Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation**|Kunyi Tang et.al.|[2612.39328](http://arxiv.org/abs/2612.39328)|null|
