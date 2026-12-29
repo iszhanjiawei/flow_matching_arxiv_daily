@@ -14,10 +14,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst**|Jayabrata Bhaduri et.al.|[2612.45236](http://arxiv.org/abs/2612.45236)|null|
+|**2026-12-28**|**Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG**|Jayabrata Bhaduri et.al.|[2612.45194](http://arxiv.org/abs/2612.45194)|null|
+|**2026-12-28**|**T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images**|Atsuhiro Noguchi et.al.|[2612.45052](http://arxiv.org/abs/2612.45052)|null|
+|**2026-12-28**|**Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy**|Joonho Kim et.al.|[2612.45045](http://arxiv.org/abs/2612.45045)|null|
+|**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**|AI2 Robotics XLab Team et.al.|[2612.45040](http://arxiv.org/abs/2612.45040)|null|
+|**2026-12-28**|**Spectral approximation and constrained sampling of equilibria in Zeitlin's model**|James Chok et.al.|[2612.44813](http://arxiv.org/abs/2612.44813)|null|
+|**2026-12-28**|**Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning**|Yichao Fu et.al.|[2612.44457](http://arxiv.org/abs/2612.44457)|null|
+|**2026-12-28**|**ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference**|Sifan Zhou et.al.|[2612.44403](http://arxiv.org/abs/2612.44403)|null|
+|**2026-12-28**|**Paidex: Dense Interaction Caption is All You Need**|Primotion Team et.al.|[2612.44304](http://arxiv.org/abs/2612.44304)|null|
+|**2026-12-28**|**The Spectral Shortcut Trap: Why End-to-End Latent Diffusion Lowers Loss but Hurts Generation**|Yigui Feng et.al.|[2612.44225](http://arxiv.org/abs/2612.44225)|null|
+|**2026-12-28**|**Human-Guided Local Robotic Polishing via Joint Motion-Force Representation and Force-Conditioned Imitation Learning**|Eunseop Song et.al.|[2612.44221](http://arxiv.org/abs/2612.44221)|null|
+|**2026-12-28**|**JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports**|Yijin Li et.al.|[2612.44194](http://arxiv.org/abs/2612.44194)|null|
+|**2026-12-28**|**Generative Multi-Objective Inverse Design of Thin-Walled Structures**|Yijing Zhou et.al.|[2612.44093](http://arxiv.org/abs/2612.44093)|null|
 |**2026-12-27**|**BOLDFlow: Network-Level Recovery of fMRI Connectivity from EEG via Conditional Flow Matching**|Andrea Protani et.al.|[2612.43488](http://arxiv.org/abs/2612.43488)|null|
 |**2026-12-27**|**Off-Support Geometry of Few-Step Diffusion and Flow Matching**|Ziqi Zhao et.al.|[2612.43481](http://arxiv.org/abs/2612.43481)|null|
 |**2026-12-27**|**SynthASD: Synthetic Data Generation and Selection for Anomalous Sound Detection**|Wenrui Liang et.al.|[2612.43276](http://arxiv.org/abs/2612.43276)|null|
 |**2026-12-27**|**LaRenderer: Latent-Space Rendering for Physically-Based Scene Representation**|Sicheng Zhou et.al.|[2612.43142](http://arxiv.org/abs/2612.43142)|null|
+|**2026-12-27**|**IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory**|Amirreza Payandeh et.al.|[2612.44021](http://arxiv.org/abs/2612.44021)|null|
+|**2026-12-27**|**CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model**|Jun Gao et.al.|[2612.43705](http://arxiv.org/abs/2612.43705)|null|
+|**2026-12-27**|**Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video**|Zhexin Liang et.al.|[2612.43640](http://arxiv.org/abs/2612.43640)|null|
 |**2026-12-26**|**Cross-Scene Vector Radiomap Prediction via Flow Matching over Scatterer Parameters**|Yi Zhang et.al.|[2612.42929](http://arxiv.org/abs/2612.42929)|null|
 |**2026-12-26**|**Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics**|Abderraouf Maoudj et.al.|[2612.42910](http://arxiv.org/abs/2612.42910)|null|
 |**2026-12-26**|**Building Simulation-Free Solvers for Optimal Transport Based Single-Cell Dynamics: A Tutorial Review**|Junda Ying et.al.|[2612.42595](http://arxiv.org/abs/2612.42595)|null|
