@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,23 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-27**|**BOLDFlow: Network-Level Recovery of fMRI Connectivity from EEG via Conditional Flow Matching**|Andrea Protani et.al.|[2612.43488](http://arxiv.org/abs/2612.43488)|null|
+|**2026-12-27**|**Off-Support Geometry of Few-Step Diffusion and Flow Matching**|Ziqi Zhao et.al.|[2612.43481](http://arxiv.org/abs/2612.43481)|null|
+|**2026-12-27**|**SynthASD: Synthetic Data Generation and Selection for Anomalous Sound Detection**|Wenrui Liang et.al.|[2612.43276](http://arxiv.org/abs/2612.43276)|null|
+|**2026-12-27**|**LaRenderer: Latent-Space Rendering for Physically-Based Scene Representation**|Sicheng Zhou et.al.|[2612.43142](http://arxiv.org/abs/2612.43142)|null|
+|**2026-12-26**|**Cross-Scene Vector Radiomap Prediction via Flow Matching over Scatterer Parameters**|Yi Zhang et.al.|[2612.42929](http://arxiv.org/abs/2612.42929)|null|
+|**2026-12-26**|**Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics**|Abderraouf Maoudj et.al.|[2612.42910](http://arxiv.org/abs/2612.42910)|null|
+|**2026-12-26**|**Building Simulation-Free Solvers for Optimal Transport Based Single-Cell Dynamics: A Tutorial Review**|Junda Ying et.al.|[2612.42595](http://arxiv.org/abs/2612.42595)|null|
+|**2026-12-26**|**CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation**|Yunxiang Liu et.al.|[2612.42455](http://arxiv.org/abs/2612.42455)|null|
+|**2026-12-25**|**Probabilistic inference of air-carbon ablation model parameters using conditional flow matching**|Vijay B. Mohan Ramu et.al.|[2612.42399](http://arxiv.org/abs/2612.42399)|null|
+|**2026-12-25**|**Guidance Does Not Extrapolate: Resolution-Equivariant Guidance for Diffusion Transformers**|Pourya Moghadam et.al.|[2612.42348](http://arxiv.org/abs/2612.42348)|null|
+|**2026-12-25**|**Adaptive Semantic Token Communication for Image Transmission with Generative Completion**|Zhiyuan Xi et.al.|[2612.42184](http://arxiv.org/abs/2612.42184)|null|
+|**2026-12-25**|**Prompt-Adapted Transport Control: Contextual Tokenwise LLM Behaviour Steering via Flow Matching**|Stefan Sylvius Wagner et.al.|[2612.42149](http://arxiv.org/abs/2612.42149)|null|
+|**2026-12-25**|**LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS**|Yiqing Lu et.al.|[2612.42061](http://arxiv.org/abs/2612.42061)|null|
+|**2026-12-25**|**Conditional Flow Matching: Statistical Guarantees and Stability of Generation**|Ding Huang et.al.|[2612.42058](http://arxiv.org/abs/2612.42058)|null|
+|**2026-12-25**|**FoMo: Generative 4D Morphing for Motion Tracking**|Yuzhuo Ao et.al.|[2612.42019](http://arxiv.org/abs/2612.42019)|null|
+|**2026-12-25**|**Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching**|Mahmoud Fakhry et.al.|[2612.41938](http://arxiv.org/abs/2612.41938)|null|
+|**2026-12-25**|**Channel-Consistent Generative Video Transmission With Adaptive Receiver-Side Refinement**|Xuyang Chen et.al.|[2612.41774](http://arxiv.org/abs/2612.41774)|null|
 |**2026-12-24**|**R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation**|Yiqi Deng et.al.|[2612.40741](http://arxiv.org/abs/2612.40741)|null|
 |**2026-12-24**|**ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation**|Junmin Gong et.al.|[2612.40640](http://arxiv.org/abs/2612.40640)|null|
 |**2026-12-24**|**JASPER: Joint Action-State Prediction with Embedding Regularization**|Akash Karnatak et.al.|[2612.40588](http://arxiv.org/abs/2612.40588)|null|
@@ -26,6 +43,7 @@
 |**2026-12-24**|**PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models**|Lngel Kyo et.al.|[2612.41052](http://arxiv.org/abs/2612.41052)|null|
 |**2026-12-24**|**Correcting Stochastic Sampling in Coupled Flow Matching**|Yingzhen Zhang et.al.|[2612.40989](http://arxiv.org/abs/2612.40989)|null|
 |**2026-12-24**|**Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction**|Qiming He et.al.|[2612.40915](http://arxiv.org/abs/2612.40915)|null|
+|**2026-12-24**|**JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis**|Stanislav R. Kirpichenko et.al.|[2612.41513](http://arxiv.org/abs/2612.41513)|null|
 |**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Lennart Röstel et.al.|[2612.39744](http://arxiv.org/abs/2612.39744)|null|
 |**2026-12-23**|**TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation**|Xingting Li et.al.|[2612.39639](http://arxiv.org/abs/2612.39639)|null|
 |**2026-12-23**|**Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation**|Kunyi Tang et.al.|[2612.39328](http://arxiv.org/abs/2612.39328)|null|
@@ -3439,5 +3457,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
