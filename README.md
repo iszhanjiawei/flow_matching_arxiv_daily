@@ -1,4 +1,4 @@
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Shubin Chen et.al.|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
+|**2026-12-29**|**OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing**|Mayur Deshmukh et.al.|[2612.46507](http://arxiv.org/abs/2612.46507)|null|
+|**2026-12-29**|**Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation**|Ziyi Chang et.al.|[2612.46439](http://arxiv.org/abs/2612.46439)|null|
+|**2026-12-29**|**EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design**|Gufeng Yu et.al.|[2612.46350](http://arxiv.org/abs/2612.46350)|null|
+|**2026-12-29**|**Extra Dimensions, Simpler Flows: Accelerating Flow Matching Training with Pretrained Visual Representations**|Zhenyu Gu et.al.|[2612.46178](http://arxiv.org/abs/2612.46178)|null|
+|**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Guozhong Luo et.al.|[2612.45830](http://arxiv.org/abs/2612.45830)|null|
+|**2026-12-29**|**FlowWriter: Online Handwritten Text Line Generation by Integrating Glyphs into Flow**|Min-Si Ren et.al.|[2612.45811](http://arxiv.org/abs/2612.45811)|null|
+|**2026-12-29**|**World Models as Version Spaces: Safe Tool Use under Hidden Rules**|Yi Xu et.al.|[2612.45800](http://arxiv.org/abs/2612.45800)|null|
 |**2026-12-28**|**PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst**|Jayabrata Bhaduri et.al.|[2612.45236](http://arxiv.org/abs/2612.45236)|null|
 |**2026-12-28**|**Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG**|Jayabrata Bhaduri et.al.|[2612.45194](http://arxiv.org/abs/2612.45194)|null|
 |**2026-12-28**|**T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images**|Atsuhiro Noguchi et.al.|[2612.45052](http://arxiv.org/abs/2612.45052)|null|
@@ -27,6 +35,8 @@
 |**2026-12-28**|**Human-Guided Local Robotic Polishing via Joint Motion-Force Representation and Force-Conditioned Imitation Learning**|Eunseop Song et.al.|[2612.44221](http://arxiv.org/abs/2612.44221)|null|
 |**2026-12-28**|**JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports**|Yijin Li et.al.|[2612.44194](http://arxiv.org/abs/2612.44194)|null|
 |**2026-12-28**|**Generative Multi-Objective Inverse Design of Thin-Walled Structures**|Yijing Zhou et.al.|[2612.44093](http://arxiv.org/abs/2612.44093)|null|
+|**2026-12-28**|**Flow4Spin: Primal-Dual SO(3)-Equivariant Riemannian Flow Matching and Exact Periodic Certification for Noncollinear and Frustrated Magnets**|Shunbo Hu et.al.|[2612.45565](http://arxiv.org/abs/2612.45565)|null|
+|**2026-12-28**|**SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs**|Pietro Palombini et.al.|[2612.45441](http://arxiv.org/abs/2612.45441)|null|
 |**2026-12-27**|**BOLDFlow: Network-Level Recovery of fMRI Connectivity from EEG via Conditional Flow Matching**|Andrea Protani et.al.|[2612.43488](http://arxiv.org/abs/2612.43488)|null|
 |**2026-12-27**|**Off-Support Geometry of Few-Step Diffusion and Flow Matching**|Ziqi Zhao et.al.|[2612.43481](http://arxiv.org/abs/2612.43481)|null|
 |**2026-12-27**|**SynthASD: Synthetic Data Generation and Selection for Anomalous Sound Detection**|Wenrui Liang et.al.|[2612.43276](http://arxiv.org/abs/2612.43276)|null|
@@ -3473,5 +3483,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
 
