@@ -22,6 +22,7 @@
 |**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Guozhong Luo et.al.|[2612.45830](http://arxiv.org/abs/2612.45830)|null|
 |**2026-12-29**|**FlowWriter: Online Handwritten Text Line Generation by Integrating Glyphs into Flow**|Min-Si Ren et.al.|[2612.45811](http://arxiv.org/abs/2612.45811)|null|
 |**2026-12-29**|**World Models as Version Spaces: Safe Tool Use under Hidden Rules**|Yi Xu et.al.|[2612.45800](http://arxiv.org/abs/2612.45800)|null|
+|**2026-12-29**|**Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching**|Khoi Tran et.al.|[2612.47173](http://arxiv.org/abs/2612.47173)|null|
 |**2026-12-28**|**PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst**|Jayabrata Bhaduri et.al.|[2612.45236](http://arxiv.org/abs/2612.45236)|null|
 |**2026-12-28**|**Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG**|Jayabrata Bhaduri et.al.|[2612.45194](http://arxiv.org/abs/2612.45194)|null|
 |**2026-12-28**|**T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images**|Atsuhiro Noguchi et.al.|[2612.45052](http://arxiv.org/abs/2612.45052)|null|
