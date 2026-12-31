@@ -1,4 +1,4 @@
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**|Zeeshan Khan et.al.|[2612.48368](http://arxiv.org/abs/2612.48368)|null|
+|**2026-12-30**|**Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery**|Wentao Li et.al.|[2612.48191](http://arxiv.org/abs/2612.48191)|null|
+|**2026-12-30**|**Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching**|Genpei Zhang et.al.|[2612.48177](http://arxiv.org/abs/2612.48177)|null|
+|**2026-12-30**|**Impact of coarse-graining operators on generative perfect-prognosis statistical downscaling**|Rachid El Montassir et.al.|[2612.48169](http://arxiv.org/abs/2612.48169)|null|
+|**2026-12-30**|**MotionFuse: Multi-Stream Motion Fusion for Motion Generation**|E-Ro Nguyen et.al.|[2612.47675](http://arxiv.org/abs/2612.47675)|null|
+|**2026-12-30**|**Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation**|Jingsheng Shi et.al.|[2612.47654](http://arxiv.org/abs/2612.47654)|null|
+|**2026-12-30**|**Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching**|Matthew H. Taylor et.al.|[2612.47505](http://arxiv.org/abs/2612.47505)|null|
 |**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Shubin Chen et.al.|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
 |**2026-12-29**|**OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing**|Mayur Deshmukh et.al.|[2612.46507](http://arxiv.org/abs/2612.46507)|null|
 |**2026-12-29**|**Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation**|Ziyi Chang et.al.|[2612.46439](http://arxiv.org/abs/2612.46439)|null|
@@ -3484,5 +3491,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
