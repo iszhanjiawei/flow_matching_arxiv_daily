@@ -21,6 +21,8 @@
 |**2026-12-30**|**MotionFuse: Multi-Stream Motion Fusion for Motion Generation**|E-Ro Nguyen et.al.|[2612.47675](http://arxiv.org/abs/2612.47675)|null|
 |**2026-12-30**|**Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation**|Jingsheng Shi et.al.|[2612.47654](http://arxiv.org/abs/2612.47654)|null|
 |**2026-12-30**|**Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching**|Matthew H. Taylor et.al.|[2612.47505](http://arxiv.org/abs/2612.47505)|null|
+|**2026-12-30**|**A Unified 3D Generation Model for the Agent Era**|Jianfeng Xiang et.al.|[2612.49085](http://arxiv.org/abs/2612.49085)|null|
+|**2026-12-30**|**Image Generation Is Not Pixel Reconstruction**|Kam Woh Ng et.al.|[2612.49053](http://arxiv.org/abs/2612.49053)|null|
 |**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Shubin Chen et.al.|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
 |**2026-12-29**|**OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing**|Mayur Deshmukh et.al.|[2612.46507](http://arxiv.org/abs/2612.46507)|null|
 |**2026-12-29**|**Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation**|Ziyi Chang et.al.|[2612.46439](http://arxiv.org/abs/2612.46439)|null|
