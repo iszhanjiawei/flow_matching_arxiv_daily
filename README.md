@@ -1,4 +1,4 @@
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection**|Thi Thu Hang Nguyen et.al.|[2612.50930](http://arxiv.org/abs/2612.50930)|null|
+|**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Yuhao Wei et.al.|[2612.50734](http://arxiv.org/abs/2612.50734)|null|
+|**2026-12-31**|**FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift**|Jingliang Gu et.al.|[2612.50536](http://arxiv.org/abs/2612.50536)|null|
+|**2026-12-31**|**When Does Flow Matching Identify the Coupling?**|Ruiyi Zhang et.al.|[2612.50449](http://arxiv.org/abs/2612.50449)|null|
+|**2026-12-31**|**Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers**|Wenjie Chen et.al.|[2612.50343](http://arxiv.org/abs/2612.50343)|null|
+|**2026-12-31**|**Generative Energy-Based Models via Attractor Modeling**|William Gao et.al.|[2612.50291](http://arxiv.org/abs/2612.50291)|null|
+|**2026-12-31**|**GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics**|Lingzhi Chen et.al.|[2612.50112](http://arxiv.org/abs/2612.50112)|null|
+|**2026-12-31**|**Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models**|Weiming Song et.al.|[2612.49921](http://arxiv.org/abs/2612.49921)|null|
+|**2026-12-31**|**DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving**|Yubing Gao et.al.|[2612.49845](http://arxiv.org/abs/2612.49845)|null|
+|**2026-12-31**|**Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport**|Junda Ying et.al.|[2612.49772](http://arxiv.org/abs/2612.49772)|null|
 |**2026-12-30**|**FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**|Zeeshan Khan et.al.|[2612.48368](http://arxiv.org/abs/2612.48368)|null|
 |**2026-12-30**|**Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery**|Wentao Li et.al.|[2612.48191](http://arxiv.org/abs/2612.48191)|null|
 |**2026-12-30**|**Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching**|Genpei Zhang et.al.|[2612.48177](http://arxiv.org/abs/2612.48177)|null|
@@ -23,6 +33,9 @@
 |**2026-12-30**|**Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching**|Matthew H. Taylor et.al.|[2612.47505](http://arxiv.org/abs/2612.47505)|null|
 |**2026-12-30**|**A Unified 3D Generation Model for the Agent Era**|Jianfeng Xiang et.al.|[2612.49085](http://arxiv.org/abs/2612.49085)|null|
 |**2026-12-30**|**Image Generation Is Not Pixel Reconstruction**|Kam Woh Ng et.al.|[2612.49053](http://arxiv.org/abs/2612.49053)|null|
+|**2026-12-30**|**Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction**|Aaron Shah et.al.|[2612.49493](http://arxiv.org/abs/2612.49493)|null|
+|**2026-12-30**|**PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation**|Hongyu Lan et.al.|[2612.49205](http://arxiv.org/abs/2612.49205)|null|
+|**2026-12-30**|**A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models**|Jaemoo Choi et.al.|[2612.49175](http://arxiv.org/abs/2612.49175)|null|
 |**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Shubin Chen et.al.|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
 |**2026-12-29**|**OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing**|Mayur Deshmukh et.al.|[2612.46507](http://arxiv.org/abs/2612.46507)|null|
 |**2026-12-29**|**Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation**|Ziyi Chang et.al.|[2612.46439](http://arxiv.org/abs/2612.46439)|null|
@@ -3493,5 +3506,5 @@
 |**2023-10-30**|**Flow Matching for Scalable Simulation-Based Inference**|Maximilian Dax et.al.|[2305.17161](http://arxiv.org/abs/2305.17161)|null|
 |**2023-07-18**|**Flow Matching in Latent Space**|Quan Dao et.al.|[2307.08698](http://arxiv.org/abs/2307.08698)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
